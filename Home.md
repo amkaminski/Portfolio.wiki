@@ -8,4 +8,4 @@ To achieve a career in NLP I must demonstrate key skills:
 * Develop Rational/Systematic Approaches to Extracting these Trends
 * Reinforce the Impact of my Work Samples by Providing Strong Documentation for them
 
-
+High lighting literary analysis, my **Phrase Segmentation** project demonstrates my personal development as a programmer. 
