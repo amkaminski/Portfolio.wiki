@@ -1,15 +1,16 @@
 # Reflections
 ## Binary Search Tree
 ### Technical Reflection
+Recursive searches are an essential tool to a programmer's toolkit. Being able to learn their value to data structures through working through a balancing task has been an excellent exercise in problem solving, learning new concepts and supplementing my NLP experience with new and varied skills. My next steps would be reformatting this program into a class library that I can integrate into Python to reduce the processing time required in my language processing projects. 
 
 ### Personal Reflection
+Working on my own BST was challenging and enjoyable, but most importantly emblematic of the road ahead. I am graduating my program at Nova Scotia Community College and joining the workforce, where instead of instructors I'll have mentors and instead of fellow students I'll have coworkers. My career moving forward will be filled with challenges from areas that I am unfamiliar with and will be required to learn about to overcome. I took a self-directed approach when completing the Binary Search Tree Project and found that while I developed a solution I still need to develop my process. For example, I worked under the assumption that the tree balanced automatically when implemented and it took time for me to realize my knowledge at that point was lacking and necessitated that I become more comfortable with my lack thereof. As my comfort with this grew my self-directed research became quicker and more efficient as I cut time trying to work with what I already knew. As I move forward to a new career I look forward to moments like these, where it is not about what I do know but rather knowing what I do not. I think Socrates said something like that. 
 
 
 ## Phrase Segmentation Project
 ### Technical Reflection
 The punctuating process in this project is passing at 60% but still shows a large area for improvement. After finishing my 3rd semester in IT Programming (shout out Nova Scotia Community College), I plan on applying what I've learned to it. I can expand the project in several areas:
 
-* Updating the _add_punctuation_function.py_ with a switch statement instead of repeating 'if' conditionals to streamline processing time.
 * Expanding the dataset by using a more directly applicable source, i.e. something with more modern language than Moby Dick, individuals rarely speak aloud that way anymore.
 * Combine the two processes (training in _mobydick_phrase_endings.py_ and processing in _add_punctuation_function.py_) into one cohesive program. This way I can run the program repetitively training on multiple sources against multiple datasets. I can observe the variances in the differing result sets and learn what needs to be further developed. 
 
