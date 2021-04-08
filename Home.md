@@ -1,5 +1,13 @@
 # My Work Portfolio
 
+## Introduction
+My name is Alex Kaminski, I studied history and now I’m a programmer- I’ve found the two aren’t dissimilar.
+
+I graduated from Mount Allison with a degree in Classical History and Philosophy in 2019, and I am soon graduating from NSCC with an IT Programming degree. I have 4 years of professional experience, working as a Research Assistant, a programmer for Lockheed Martin and volunteering as a Fencing Instructor. 
+
+Beginning my career as a programmer I am now building upon an experiential foundation granted by my education, further developing skills that permit me work in my favored programming field of NLP (_Natural Language Processing_). Within this portfolio are work samples that demonstrate my ability to organize data into an efficient and accessible format, note trends, extract them programmatically and most importantly convey their significance to my development through concise communication.
+
+
 ## Samples of my Favored Coding Areas
 This repository contains samples of my ongoing personal work in the area of NLP (Natural Language Processing)- developing scripts and programs that analyze the written or spoken word to derive more information than is said. In clear terms, language is a large, complicated dataset that I very much enjoy working with. I am making it a career goal to work in a job that demands this. 
 
